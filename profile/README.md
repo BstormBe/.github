@@ -8,7 +8,8 @@ Bienvenue dans l'espace membres. Vous voyez cette page parce que vous faites par
 
 | Dépôt | Visibilité | Contenu |
 |---|---|---|
-| [EventFlow](https://github.com/BstormBe/EventFlow) | public | Fil rouge Testeur QA : billetterie React · FastAPI · PostgreSQL, bugs pédagogiques `SEED_BUGS` |
+| [EventFlow](https://github.com/BstormBe/EventFlow) | public | Application de référence du fil rouge Testeur QA : billetterie React · FastAPI · PostgreSQL, bugs pédagogiques `SEED_BUGS` |
+| [EventFlow-QA](https://github.com/BstormBe/EventFlow-QA) | public | Dépôt à forker par les stagiaires : application + projet de tests `qa/` (PyTest, Playwright, Selenium, Locust), CI GitHub Actions, Allure, SonarQube Cloud |
 | [Exemple_WebApi_Net_Testing](https://github.com/BstormBe/Exemple_WebApi_Net_Testing) | privé | Tests d'une Web API .NET |
 
 ## 🔁 CI/CD avec GitHub Actions (à suivre dans l'ordre)
@@ -44,7 +45,7 @@ Bienvenue dans l'espace membres. Vous voyez cette page parce que vous faites par
 
 | Dépôt | Contenu |
 |---|---|
-| [bstorm-learning](https://github.com/BstormBe/bstorm-learning) | Plateforme pédagogique BStorm |
+| [bstorm-learning](https://github.com/BstormBe/bstorm-learning) | Plateforme pédagogique BStorm (privée, accès sur demande) |
 
 ## 🗄️ Archives (2022-2023, lecture seule)
 
