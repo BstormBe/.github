@@ -10,7 +10,6 @@ Bienvenue dans l'espace membres. Vous voyez cette page parce que vous faites par
 |---|---|---|
 | [EventFlow](https://github.com/BstormBe/EventFlow) | public | Application de référence du fil rouge Testeur QA : billetterie React · FastAPI · PostgreSQL, bugs pédagogiques `SEED_BUGS` |
 | [EventFlow-QA](https://github.com/BstormBe/EventFlow-QA) | public | Dépôt à forker par les stagiaires : application + projet de tests `qa/` (PyTest, Playwright, Selenium, Locust), CI GitHub Actions, Allure, SonarQube Cloud |
-| [Exemple_WebApi_Net_Testing](https://github.com/BstormBe/Exemple_WebApi_Net_Testing) | privé | Tests d'une Web API .NET |
 
 ## 🔁 CI/CD avec GitHub Actions (à suivre dans l'ordre)
 
@@ -21,6 +20,12 @@ Bienvenue dans l'espace membres. Vous voyez cette page parce que vous faites par
 | 03 | [CICD_Demo03__Action_and_Build](https://github.com/BstormBe/CICD_Demo03__Action_and_Build) | Actions réutilisables et build |
 | 04 | [CICD_Demo04__Deploy_by_FTP](https://github.com/BstormBe/CICD_Demo04__Deploy_by_FTP) | Déploiement FTP |
 | 05 | [CICD_Demo05__Deploy_by_Container](https://github.com/BstormBe/CICD_Demo05__Deploy_by_Container) | Déploiement par conteneur |
+
+## 🤖 IA générative & LLM
+
+| Dépôt | Visibilité | Contenu |
+|---|---|---|
+| [langchain_course](https://github.com/BstormBe/langchain_course) | public | Formation LangChain (2 jours) : 11 notebooks Python et leur version LangChain.js, 10 exercices, fil rouge « assistant de support technique local », Ollama + ChromaDB en local |
 
 ## 🏛️ Architecture & .NET
 
